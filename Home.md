@@ -8,6 +8,11 @@ Zipkin is a distributed tracing system that helps us gather timing data for all 
 ## Documentation
 * See http://twitter.github.com/zipkin
 
+## External Projects that Use Zipkin
+* [Tryfer: A Twisted Tracing library compatible with Zipkin](https://github.com/racker/tryfer)
+* [Restkin: RESTkin is a REST API for Twitter's Zipkin](https://github.com/racker/restkin)
+* [node-tryfer: A Node Zipkin Tracer Library](https://github.com/racker/node-tryfer)
+
 ## Videos
 * TODO
 
