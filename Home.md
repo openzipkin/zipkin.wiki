@@ -18,7 +18,7 @@ Zipkin is a distributed tracing system that helps us gather timing data for all 
 * TODO
 
 ## Presentations
-* TODO
+* [InfoQ Presentation](http://www.infoq.com/presentations/Zipkin)
 
 ## Articles around the web
 * [Twitter Engineering Blog: Distributed Systems Tracing with Zipkin](http://engineering.twitter.com/2012/06/distributed-systems-tracing-with-zipkin.html).
