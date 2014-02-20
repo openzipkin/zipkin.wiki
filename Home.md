@@ -13,6 +13,7 @@ Zipkin is a distributed tracing system that helps us gather timing data for all 
 * [Restkin: RESTkin is a REST API for Twitter's Zipkin](https://github.com/racker/restkin)
 * [node-tryfer: A Node Zipkin Tracer Library](https://github.com/racker/node-tryfer)
 * [Brave: A Dapper implementation for Java/Spring](https://github.com/kristofa/brave)
+* [Clair ProtoRPC](https://github.com/robbinfan/claire-protorpc)
 
 ## Videos
 * TODO
