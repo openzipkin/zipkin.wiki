@@ -15,6 +15,7 @@ Zipkin is a distributed tracing system that helps us gather timing data for all 
 * [Brave: A Dapper implementation for Java/Spring](https://github.com/kristofa/brave)
 * [Deeply Nested Brave](https://github.com/leigu/brave-tracer-example)
 * [Clair ProtoRPC](https://github.com/robbinfan/claire-protorpc)
+* [django-zipkin](https://github.com/prezi/django-zipkin)
 
 ## Videos
 * TODO
