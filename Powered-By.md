@@ -17,6 +17,17 @@ We use Zipkin to investigate system behavior through out all of Twitter.
 
 <tr>
 <td>
+<a href="http://www.finn.no">FINN.no</a>
+</td>
+<td>
+<p>
+We use it to reason about our services and get a complete map of our microservice platform.
+</p>
+</td>
+</tr>
+
+<tr>
+<td>
 <a href="http://www.todo.com/">TODO</a>
 </td>
 <td>
