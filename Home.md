@@ -6,7 +6,7 @@ Zipkin is a distributed tracing system that helps us gather timing data for all 
 * [@ZipkinProject on Twitter](http://twitter.com/zipkinproject)
 
 ## Documentation
-* See http://twitter.github.com/zipkin
+* See http://zipkin.io/
 
 ## External Projects that Use Zipkin
 * [Tryfer: A Twisted Tracing library compatible with Zipkin](https://github.com/racker/tryfer)
